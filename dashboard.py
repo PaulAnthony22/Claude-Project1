@@ -94,12 +94,12 @@ DASHBOARD_HTML = """
     </div>
     <div class="stat-card">
       <div class="label">Est. Monthly Revenue</div>
-      <div class="value green">${{ "%.2f"|format(stats.total_monthly_revenue) }}</div>
+      <div class="value green">£{{ "%.2f"|format(stats.total_monthly_revenue) }}</div>
       <div class="sub">conservative estimate</div>
     </div>
     <div class="stat-card">
       <div class="label">Est. Annual Revenue</div>
-      <div class="value green">${{ "%.0f"|format(stats.total_monthly_revenue * 12) }}</div>
+      <div class="value green">£{{ "%.0f"|format(stats.total_monthly_revenue * 12) }}</div>
       <div class="sub">if maintained</div>
     </div>
     <div class="stat-card">
@@ -115,7 +115,7 @@ DASHBOARD_HTML = """
     <div class="stat-card">
       <div class="label">Avg Revenue / Article</div>
       <div class="value green">
-        ${{ "%.2f"|format(stats.avg_revenue_per_article) }}<span style="font-size:1rem">/mo</span>
+        £{{ "%.2f"|format(stats.avg_revenue_per_article) }}<span style="font-size:1rem">/mo</span>
       </div>
       <div class="sub">growing as articles rank</div>
     </div>
@@ -134,7 +134,7 @@ DASHBOARD_HTML = """
         </div>
         <div class="niche-stat">
           <div class="ns-label">Est. Monthly</div>
-          <div class="ns-value" style="color:#4ade80">${{ "%.2f"|format(niche.monthly_revenue) }}</div>
+          <div class="ns-value" style="color:#4ade80">£{{ "%.2f"|format(niche.monthly_revenue) }}</div>
         </div>
         <div class="niche-stat">
           <div class="ns-label">Link Slots</div>
@@ -174,7 +174,7 @@ DASHBOARD_HTML = """
           <td><span class="niche-tag">{{ a.niche }}</span></td>
           <td>{{ "{:,}".format(a.word_count) }}</td>
           <td class="links-count">{{ a.affiliate_links }}</td>
-          <td class="revenue">${{ "%.2f"|format(a.estimated_monthly_revenue) }}</td>
+          <td class="revenue">£{{ "%.2f"|format(a.estimated_monthly_revenue) }}</td>
           <td>{{ a.generated_at[:10] }}</td>
         </tr>
         {% endfor %}

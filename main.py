@@ -63,8 +63,8 @@ def cmd_status():
     print(f"  Total Articles:         {len(log)}")
     print(f"  Total Words:            {total_words:,}")
     print(f"  Affiliate Link Slots:   {total_links}")
-    print(f"  Est. Monthly Revenue:   ${total_revenue:.2f}")
-    print(f"  Est. Annual Revenue:    ${total_revenue*12:.0f}")
+    print(f"  Est. Monthly Revenue:   £{total_revenue:.2f}")
+    print(f"  Est. Annual Revenue:    £{total_revenue*12:.0f}")
 
     # Per-niche breakdown
     niche_map = {}
@@ -86,7 +86,7 @@ def cmd_status():
         print(f"  [{a['generated_at'][:10]}] {a['title'][:55]}")
         print(f"           Niche: {a['niche']} | "
               f"Words: {a['word_count']} | "
-              f"Est: ${a['estimated_monthly_revenue']:.2f}/mo")
+              f"Est: £{a['estimated_monthly_revenue']:.2f}/mo")
 
     print(f"\n💡 Output files: {Path('output').absolute()}")
     print(f"💡 Dashboard:    python main.py --dashboard  (then open localhost:5000)\n")

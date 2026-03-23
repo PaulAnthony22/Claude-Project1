@@ -49,7 +49,7 @@ DEFAULT_NICHES = [
         "commission_rate": 0.30,
         "avg_product_price": 99,
         "keywords": [
-            "best budgeting app 2025",
+            "best budgeting app 2026",
             "YNAB vs Mint review",
             "robo advisor comparison",
             "best credit cards for cashback",
@@ -68,7 +68,7 @@ DEFAULT_NICHES = [
         "commission_rate": 0.25,
         "avg_product_price": 200,
         "keywords": [
-            "best AI writing tools 2025",
+            "best AI writing tools 2026",
             "ChatGPT alternatives for business",
             "AI tools for content creators",
             "best AI code assistant",

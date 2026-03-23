@@ -54,7 +54,7 @@ Requirements:
 - Add [AFFILIATE_LINK] placeholder after each product mention where a real link would go
 - Include a comparison table if reviewing 3+ products
 - Add 5 FAQ questions at the end with answers
-- Write the current year as 2025 where relevant
+- Write the current year as 2026 where relevant
 
 Write the full article now:"""
 
@@ -71,20 +71,15 @@ def generate_article(niche: dict, keyword: str) -> dict:
     # Use streaming for long articles — prevents timeout
     full_text = ""
     with client.messages.stream(
-        model="claude-opus-4-6",
+        model="claude-haiku-4-5-20251001",
         max_tokens=4096,
-        thinking={"type": "adaptive"},
         system=_build_system_prompt(),
         messages=[
             {"role": "user", "content": _build_article_prompt(niche, keyword)}
         ],
     ) as stream:
-        for event in stream:
-            if (
-                event.type == "content_block_delta"
-                and event.delta.type == "text_delta"
-            ):
-                full_text += event.delta.text
+        for text in stream.text_stream:
+            full_text += text
 
         final_msg = stream.get_final_message()
         usage = final_msg.usage

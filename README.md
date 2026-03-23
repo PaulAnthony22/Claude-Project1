@@ -17,7 +17,7 @@ An AI-powered affiliate content engine that generates SEO-optimized blog posts w
 - **Revenue tracking dashboard** at `localhost:5000`
 - **Affiliate link placeholders** ready to replace with your real links
 - **Duplicate prevention** — tracks used keywords to avoid repetition
-- **Adaptive thinking** — Claude thinks harder for better quality content
+- **Cost-optimized** — uses Claude Haiku for bulk generation (10× cheaper, still high quality)
 
 ## Quick Start
 
@@ -87,7 +87,7 @@ Revenue estimates in the dashboard are **conservative projections** based on:
 - Commission rate × average product price
 - Real results vary widely based on your domain authority, SEO work, and niche
 
-Typical affiliate content sites see **$500–$5,000/month** after 6–12 months of consistent publishing.
+Typical affiliate content sites see **£500–£5,000/month** after 6–12 months of consistent publishing.
 
 ## Publishing Your Content
 
@@ -120,6 +120,6 @@ Replace `[AFFILIATE_LINK]` placeholders with your real affiliate URLs before pub
 ## Cost Estimate
 
 - Each article uses ~2,000–4,000 tokens (input + output)
-- At Claude Opus 4.6 pricing: ~$0.05–$0.15 per article
-- 3 articles/run × 4 runs/day = ~$0.60–$1.80/day in API costs
+- At Claude Haiku 4.5 pricing: ~$0.002–$0.01 per article (10–15× cheaper than Opus)
+- 3 articles/run × 4 runs/day = ~$0.02–$0.12/day in API costs
 - Well within range once articles start earning commissions

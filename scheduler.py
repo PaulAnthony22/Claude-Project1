@@ -43,10 +43,10 @@ def run_generation_job():
         print(f"\n{'─'*60}")
         print(f"Run complete: {len(new_articles)} articles generated")
         print(f"  Total affiliate link slots: {total_links}")
-        print(f"  Est. monthly revenue (new articles): ${total_revenue:.2f}")
+        print(f"  Est. monthly revenue (new articles): £{total_revenue:.2f}")
 
         all_revenue = sum(a["estimated_monthly_revenue"] for a in log)
-        print(f"  Est. monthly revenue (all {len(log)} articles): ${all_revenue:.2f}/mo")
+        print(f"  Est. monthly revenue (all {len(log)} articles): £{all_revenue:.2f}/mo")
         print(f"{'─'*60}")
     else:
         print("No articles generated this run.")
